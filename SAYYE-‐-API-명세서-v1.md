@@ -1,1 +1,0 @@
-SAYYE API 명세서
